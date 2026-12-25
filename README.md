@@ -1,85 +1,57 @@
-# three-tier-visual
+# 3-Tier Architecture Project
 
-An animated, step-by-step diagram that explains a **three-tier architecture** (web, application, database) inside an AWS VPC with an Internet Gateway using a restaurant run by a owner named Ravi. No build step, no dependencies: plain HTML, CSS and JavaScript.
+A visual learning web project about 3-tier architecture by Indhu K, with HTML, CSS, and JavaScript.
 
-| Tech term | Restaurant analogy |
+![HTML](https://img.shields.io/badge/HTML-blue) ![CSS](https://img.shields.io/badge/CSS-blue) ![JavaScript](https://img.shields.io/badge/JavaScript-blue)
+
+## 👩‍💻 About the Developer
+
+**Indhu K** — Aspiring Java Developer, B.E. Computer Science and Engineering student at Meenakshi College of Engineering, Chennai. Currently learning Spring Boot and AWS through hands-on projects.
+
+- LinkedIn: https://www.linkedin.com/in/indhu-k-278530346
+- GitHub: https://github.com/indhu810
+- AWS Builder Center: https://builder.aws.com/community/@indhucloud10/
+
+## ✨ Features / Highlights
+
+- Visual explanation of 3-tier architecture
+- CSS styling and JavaScript interaction
+
+## 🛠️ Tech Stack
+
+| Area | Technology |
 |---|---|
-| Browser / user | The hungry guest |
-| VPC | Ravi's fenced plot |
-| Internet Gateway | The main gate in the fence |
-| Public / private subnet | Guest-friendly dining hall / staff-only kitchen and pantry |
-| Web servers (presentation tier) | Dining hall with waiters |
-| App servers (application tier) | Kitchen with chefs |
-| Database (data tier) | Pantry and ledger book |
-| Load balancer | Receptionist who seats guests |
-| API call | Order slip from waiter to chef |
-| Cache | Quick shelf next to the chef |
-| Replica | Photocopy of the ledger in another building |
-| Auto Scaling | Extra staff in rush hour |
-| Security group / Firewall | Door guards |
+| Technologies | HTML, CSS, JavaScript |
+| Tools | Git, GitHub |
 
-## Moving objects
+## 📂 Repository Contents
 
-| Packet | Meaning |
-|---|---|
-| ✉️ | Visitor request |
-| 📝 | Order slip (API call) |
-| 💾 | Data going to the database |
-| ⚡ | Cache hit (fast answer) |
-| 🔁 | Database replication |
-| ✅ | Response going back |
-| 😈 | Intruder (gets blocked) |
+Files: `index.html`, `css/`, `js/`, LICENSE, README.
 
-## The 12 steps
+## 📚 What I Learned
 
-1. **The big picture**: three tiers and the users
-2. **The fenced plot**: the VPC (10.0.0.0/16)
-3. **The main gate**: Internet Gateway and the internet
-4. **Open and private areas**: public and private subnets
-5. **Tier 1: Dining hall**: web server and a first request
-6. **The receptionist**: load balancer shares requests
-7. **Tier 2: Kitchen**: app servers and the API call
-8. **Tier 3: Pantry**: primary database, data out and answer back
-9. **The quick shelf**: cache hit versus cache miss
-10. **Staying open**: replica in zone B and Auto Scaling
-11. **Door guards**: firewall, security groups, blocked intruder
-12. **One order's journey**: full round trip with numbered stops
+- Building and documenting projects in public on GitHub
+- Practicing HTML through hands-on work
+- Organizing project files, screenshots, and documentation
 
-## Run locally
+## 🎯 Use Cases
 
-```bash
-cd three-tier-visual
-python3 -m http.server 8000
-```
-Open http://localhost:8000
+- Portfolio evidence of hands-on learning for Java fresher / internship applications
+- Revision material for interviews and concepts
+- Foundation for future, larger projects
 
-## Host on GitHub Pages
+## 🚀 Future Improvements
 
-1. Create a new repository on GitHub and upload all files (keep the folder structure).
-2. Open the repository **Settings > Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**.
-4. Select branch **main** and folder **/ (root)**, then click **Save**.
-5. Wait a minute. Your site is live at `https://YOUR-USERNAME.github.io/REPO-NAME/`.
+- Add more features and cleaner structure as I learn
+- Add run instructions and screenshots where missing
+- Connect with backend/cloud (Spring Boot, AWS) in future versions
 
-## Project structure
+## 📬 Connect With Me
 
-```
-three-tier-visual/
-  index.html     page structure only
-  css/style.css  page theme (light/dark) and diagram styling
-  js/app.js      builds the SVG, step data and caption text
-  .nojekyll      tells GitHub Pages to serve files as they are
-  LICENSE        MIT (replace YOUR NAME)
-  README.md
-```
+- LinkedIn: https://www.linkedin.com/in/indhu-k-278530346
+- GitHub: https://github.com/indhu810
+- Repository: https://github.com/indhu810/3tirepro
 
-## Customise
+---
 
-- **Text:** edit the `STEPS` array (titles, plain words, technical names) and `LEGEND` at the top of `js/app.js`.
-- **Colours:** change `--gold`, `--teal`, `--purple`, `--blue`, `--red`, `--green` on `.stage` in `css/style.css`. Page colours are the variables in `:root`.
-- **Layout:** boxes are placed with `box(step, colour, x, y, w, h, title, subtitle)`; wires live in the `W` object (SVG path strings).
-- **Motion:** packets use `pkt(step, emoji, wireId, startSeconds, durationSeconds)`. Users who prefer reduced motion see a still diagram.
-
-## License
-
-MIT. See `LICENSE`.
+⭐ Thank you for visiting this repository!
